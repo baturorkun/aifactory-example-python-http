@@ -1,0 +1,37 @@
+{
+  "model": {
+    "provider": "${AI_PROVIDER:-mock}",
+    "name": "${AI_MODEL:-mock}",
+    "reviewerName": "${AI_REVIEWER_MODEL:-mock}",
+    "baseUrl": "${AI_BASE_URL:-}",
+    "apiKey": "${AI_API_KEY:-}"
+  },
+  "pipeline": {
+    "maxRetries": 3,
+    "timeboxMs": 180000,
+    "maxFixIterations": 3
+  },
+  "paths": {
+    "requirements": "./requirements",
+    "constraints": "./constraints",
+    "runs": "./runs",
+    "handoffs": "./handoffs",
+    "templates": "./templates",
+    "prompts": "../aifactory/packages/agent-factory/prompts"
+  },
+  "targetProject": {
+    "root": ".",
+    "applyArtifacts": true,
+    "allowedPaths": [
+      "src",
+      "tests"
+    ],
+    "commands": {
+      "typeCheck": "pnpm typecheck",
+      "test": "pnpm test"
+    }
+  },
+  "domain": {
+    "rules": []
+  }
+}

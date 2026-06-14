@@ -1,0 +1,26 @@
+{
+  "targetFiles": [
+    "src/main.py",
+    "tests/test_main.py"
+  ],
+  "stack": "Python standard library HTTP server",
+  "forbidden": [
+    "Flask",
+    "FastAPI",
+    "Django",
+    "External HTTP framework",
+    "Node.js",
+    "TypeScript"
+  ],
+  "server": {
+    "host": "localhost",
+    "port": 8000,
+    "rootPath": "/",
+    "expectedBody": "Hello World"
+  },
+  "notes": [
+    "Use only Python standard library modules.",
+    "Avoid starting a blocking server during test import.",
+    "Tests should validate the request handler behavior without requiring a long-running manual server process."
+  ]
+}

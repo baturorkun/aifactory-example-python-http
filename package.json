@@ -1,0 +1,10 @@
+{
+  "name": "myproject",
+  "private": true,
+  "version": "0.1.0",
+  "scripts": {
+    "factory": "../aifactory/packages/agent-factory/bin/factory.js",
+    "typecheck": "python3 -m py_compile src/main.py",
+    "test": "python3 -m unittest discover -s tests"
+  }
+}
